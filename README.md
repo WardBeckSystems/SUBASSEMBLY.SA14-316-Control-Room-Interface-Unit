@@ -13,7 +13,7 @@ Ward-Beck Systems sub-assembly SA14-316. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-316 - POD 7 - CONTROL ROOM INTERFACE`
+- [14-316 - POD 7 - CONTROL ROOM INTERFACE](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-316%20-%20POD%207%20-%20CONTROL%20ROOM%20INTERFACE/)
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
